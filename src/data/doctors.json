@@ -1,0 +1,153 @@
+{
+    "doctors": [{
+            "id": 1,
+            "name": {
+                "en": "Dr. Leila Haddad",
+                "ar": "د. ليلى حداد"
+            },
+            "specialty": {
+                "en": "Cardiology",
+                "ar": "أمراض القلب"
+            },
+            "photo": "https://randomuser.me/api/portraits/women/44.jpg",
+            "location": {
+                "en": "Damascus - Al-Mazzeh",
+                "ar": "دمشق - المزة"
+            },
+            "bio": {
+                "en": "Dr. Leila Haddad is a cardiologist with over 15 years of experience helping patients maintain healthy hearts through personalized care and preventive medicine.",
+                "ar": "د. ليلى حداد طبيبة قلب بخبرة تزيد عن 15 عاماً، تساعد المرضى في الحفاظ على صحة القلب من خلال رعاية شخصية وطب وقائي."
+            },
+            "availableSlots": [
+                { "date": "2025-10-20", "times": ["09:00", "10:00", "11:30", "15:00"] },
+                { "date": "2025-10-21", "times": ["10:00", "13:00", "16:00"] },
+                { "date": "2025-10-22", "times": ["09:30", "11:00", "14:00"] }
+            ]
+        },
+        {
+            "id": 2,
+            "name": {
+                "en": "Dr. Omar Al-Saleh",
+                "ar": "د. عمر الصالح"
+            },
+            "specialty": {
+                "en": "Dermatology",
+                "ar": "الأمراض الجلدية"
+            },
+            "photo": "https://randomuser.me/api/portraits/men/31.jpg",
+            "location": {
+                "en": "Aleppo - Al-Jdayde",
+                "ar": "حلب - الجديدة"
+            },
+            "bio": {
+                "en": "Dr. Omar Al-Saleh specializes in skin care and cosmetic dermatology, providing advanced treatments for acne, allergies, and aesthetic procedures.",
+                "ar": "د. عمر الصالح متخصص في العناية بالبشرة والجلدية التجميلية، يقدم علاجات متقدمة لحب الشباب والحساسية والإجراءات التجميلية."
+            },
+            "availableSlots": [
+                { "date": "2025-10-20", "times": ["08:30", "09:30", "11:00"] },
+                { "date": "2025-10-21", "times": ["10:00", "11:30", "14:30"] },
+                { "date": "2025-10-22", "times": ["09:00", "10:30", "13:00"] }
+            ]
+        },
+        {
+            "id": 3,
+            "name": {
+                "en": "Dr. Samira Nassar",
+                "ar": "د. سميرة نصار"
+            },
+            "specialty": {
+                "en": "Pediatrics",
+                "ar": "طب الأطفال"
+            },
+            "photo": "https://randomuser.me/api/portraits/women/50.jpg",
+            "location": {
+                "en": "Homs - Al-Inshaat",
+                "ar": "حمص - الإنشاءات"
+            },
+            "bio": {
+                "en": "Dr. Samira Nassar is a pediatrician who focuses on preventive care and child development. She’s known for her friendly and caring approach to young patients.",
+                "ar": "د. سميرة نصار طبيبة أطفال تهتم بالرعاية الوقائية وتطور الطفل، معروفة بأسلوبها الودود والحنون مع الأطفال."
+            },
+            "availableSlots": [
+                { "date": "2025-10-19", "times": ["09:00", "10:00", "13:30", "15:00"] },
+                { "date": "2025-10-20", "times": ["09:30", "11:00", "12:30", "16:00"] },
+                { "date": "2025-10-21", "times": ["08:30", "10:00", "11:30"] }
+            ]
+        },
+        {
+            "id": 4,
+            "name": {
+                "en": "Dr. Rami Tahan",
+                "ar": "د. رامي طحان"
+            },
+            "specialty": {
+                "en": "Neurology",
+                "ar": "طب الأعصاب"
+            },
+            "photo": "https://randomuser.me/api/portraits/men/54.jpg",
+            "location": {
+                "en": "Latakia - Corniche",
+                "ar": "اللاذقية - الكورنيش"
+            },
+            "bio": {
+                "en": "Dr. Rami Tahan is a neurologist specializing in nervous system disorders. He combines modern diagnostics with compassionate care.",
+                "ar": "د. رامي طحان طبيب أعصاب متخصص في اضطرابات الجهاز العصبي، يجمع بين التشخيص الحديث والرعاية الإنسانية."
+            },
+            "availableSlots": [
+                { "date": "2025-10-20", "times": ["10:00", "12:00", "14:00"] },
+                { "date": "2025-10-21", "times": ["09:00", "11:30", "13:00", "16:00"] },
+                { "date": "2025-10-22", "times": ["09:30", "12:30", "15:30"] }
+            ]
+        },
+        {
+            "id": 5,
+            "name": {
+                "en": "Dr. Nour Dabbagh",
+                "ar": "د. نور دباغ"
+            },
+            "specialty": {
+                "en": "General Medicine",
+                "ar": "الطب العام"
+            },
+            "photo": "https://randomuser.me/api/portraits/women/65.jpg",
+            "location": {
+                "en": "Damascus - Baramkeh",
+                "ar": "دمشق - البرامكة"
+            },
+            "bio": {
+                "en": "Dr. Nour Dabbagh provides general medical care for families, focusing on preventive medicine, diagnostics, and lifestyle counseling.",
+                "ar": "د. نور دباغ تقدم رعاية طبية عامة للعائلات، تركز على الطب الوقائي والتشخيص والإرشاد الصحي."
+            },
+            "availableSlots": [
+                { "date": "2025-10-20", "times": ["08:00", "09:00", "11:00", "14:00"] },
+                { "date": "2025-10-21", "times": ["09:30", "12:00", "15:00"] },
+                { "date": "2025-10-22", "times": ["10:00", "11:00", "13:30"] }
+            ]
+        },
+        {
+            "id": 6,
+            "name": {
+                "en": "Dr. Hala Al-Masri",
+                "ar": "د. هالة المصري"
+            },
+            "specialty": {
+                "en": "Obstetrics & Gynecology",
+                "ar": "طب النساء والتوليد"
+            },
+            "photo": "https://randomuser.me/api/portraits/women/68.jpg",
+            "location": {
+                "en": "Tartus - Al-Mina",
+                "ar": "طرطوس - الميناء"
+            },
+            "bio": {
+                "en": "Dr. Hala Al-Masri is an experienced OB-GYN offering compassionate care for women’s health, pregnancy monitoring, and reproductive wellness.",
+                "ar": "د. هالة المصري طبيبة نسائية ذات خبرة تقدم رعاية إنسانية لصحة المرأة، متابعة الحمل، والصحة الإنجابية."
+            },
+            "availableSlots": [
+                { "date": "2025-10-20", "times": ["09:00", "10:30", "13:00", "15:30"] },
+                { "date": "2025-10-21", "times": ["08:30", "11:00", "14:00"] },
+                { "date": "2025-10-22", "times": ["09:30", "12:00", "16:00"] }
+            ]
+        }
+    ]
+}

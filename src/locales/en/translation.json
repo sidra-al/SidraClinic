@@ -1,0 +1,108 @@
+{
+    "nav": {
+        "home": "Home",
+        "booking": "Appointment",
+        "bookings": "Bookings",
+        "login": "Login",
+        "signup": "Sign Up",
+        "language": "EN / عربي"
+    },
+
+    "hero": {
+
+        "titleLine1": "Welcome to ",
+        "titleLine2": "{{clinic}}",
+        "subtitle": "Comprehensive healthcare with the highest standards",
+        "button": "Book Your Appointment"
+    },
+
+    "services": {
+        "title": "Our Services",
+        "consult": "Medical Consultations",
+        "consult_desc": "Accurate diagnosis and continuous follow-up by top doctors.",
+        "lab": "Laboratory Tests",
+        "lab_desc": "Advanced lab equipment for fast and precise results.",
+        "chronic": "Chronic Disease Care",
+        "chronic_desc": "Customized treatment plans for diabetes, hypertension, and more.",
+        "women": "Women & Children Care",
+        "women_desc": "Comprehensive services for pregnant women and children."
+    },
+
+    "about": {
+        "title": "Why Choose Us?",
+        "experience": "Highly Experienced Doctors",
+        "experience_desc": "Specialized medical team ensuring top-quality care.",
+        "privacy": "Privacy & Safety",
+        "privacy_desc": "We protect your data and provide a safe, comfortable environment.",
+        "scheduling": "Flexible & Fast Scheduling",
+        "scheduling_desc": "Book easily and choose a time that suits you.",
+        "comfort": "Patient-Centered Comfort",
+        "comfort_desc": "We care for your emotional well-being as much as your health."
+    },
+
+    "contact": {
+        "title": "Contact Us",
+        "full_name": "Full Name",
+        "phone": "Phone Number",
+        "message": "Describe your condition or symptoms",
+        "submit": "Submit Case",
+        "location_title": "Clinic Location",
+        "phone_label": "Phone",
+        "whatsapp_label": "WhatsApp",
+        "address": "Damascus – Al-Mazza – Opposite Al-Razi Hospital"
+    },
+
+    "footer": {
+        "clinic": "Sidra Clinic",
+        "rights": "© 2025 Sidra Clinic – All rights reserved",
+        "quick_links": "Quick Links",
+        "follow_us": "Follow Us",
+        "phone": "Phone",
+        "whatsapp": "WhatsApp"
+    },
+
+    "booking": {
+        "title": "Confirm Appointment",
+        "name": "Full Name",
+        "phone": "Phone Number",
+        "confirm_button": "Confirm Appointment",
+        "success_message": "✅ Appointment confirmed for {{date}} at {{time}}. Thank you!",
+        "no_doctor": "Doctor not found or data missing.",
+        "available_slots": "Available Slots",
+        "view_details": "View Details"
+    },
+
+    "admin": {
+        "title": "Bookings Dashboard",
+        "subtitle": "View all confirmed appointments",
+        "no_bookings": "No bookings available.",
+        "table": {
+            "name": "Name",
+            "phone": "Phone",
+            "doctor": "Doctor",
+            "date": "Date",
+            "time": "Time"
+        },
+        "actions": {
+            "delete": "Delete",
+            "edit": "Edit",
+            "confirm_delete": "Are you sure you want to delete this booking?",
+            "success_delete": "Booking deleted successfully."
+        }
+    },
+
+    "login": {
+        "title": "Login",
+        "email": "Email",
+        "password": "Password",
+        "button": "Login"
+    },
+
+    "signup": {
+        "title": "Create New Account",
+        "name": "Full Name",
+        "email": "Email",
+        "password": "Password",
+        "button": "Sign Up"
+    }
+}
